@@ -109,7 +109,7 @@ A beautiful result of Earth system interactions: the Great Barrier Reef in Austr
 </tr>
 {%endcomment%}
 </table>
-<sup><strong>*</strong>Application and tuition fees apply only to applicants coming from countries outside of the EU (otherwise €0).</sup>
+<sup><strong>*</strong>Application and tuition fees apply only to those coming from countries outside of the EU (otherwise €0).</sup>
 {%comment%}
 <div >
 	<i><strong>If you come from a slow-visa country, please apply as soon as possible!</strong>	
@@ -118,7 +118,7 @@ A beautiful result of Earth system interactions: the Great Barrier Reef in Austr
 {%endcomment%}
 
 <p>
-For further inquiries, contact: <i><span style="color:#0c778d">es-master@fau.de</span></i>
+For further inquiries, contact: <i><span style="color:#0c778d">es-master@fau.de</span> Alternatively, you can give us a call at <span style="color:#0c778d">+49 (0)9131 8589725.</span></i> 
 </p>
 </div>
 
