@@ -5,21 +5,21 @@ header:
 #  caption: "Photo by Sebastian Teichert"
   image_fullwidth: "images/headers/esde-coast.jpg"
 #  caption: "<a href='https://www.britannica.com/place/Great-Barrier-Reef#/media/1/242906/68647'>The Great Barrier Reef, off the coast of Queensland, Australia.</a>"
-# widget1:
-#   title: "Prospective students"
-#   url: '/admission/'
-#   image: "images/misc/for_students.jpg"
-#   text: 'Are you interested in applying? Check out the admission requirements, the application process and start applying now.'
-# widget2:
-#   title: "Tour"
-#   url: '/about/erlangen_and_the_FAU/'
-#   image: "images/widgets/pal.png"
-#   text: 'Get to know our paleobiology program at the FAU! Learn about the institution, the program, students and instructors.'
-# widget3:
-#   title: "For current students"
-#   url: '/resources/'
-#   image: "images/widgets/join.jpg"
-#   text: 'Do you feel stuck with your administration or formalities? Need information, or help with the curriculum?'
+widget1:
+  title: "Prospective students"
+  url: '/prospective/'
+  image: "images/misc/for_students.jpg"
+  text: 'Are you interested in applying? Check out the admission requirements, the application process and start applying now.'
+widget2:
+  title: "Tour"
+  url: '/about/erlangen_and_the_FAU/'
+  image: "images/widgets/pal.png"
+  text: 'Get to know our paleobiology program at the FAU! Learn about the institution, the program, students and instructors.'
+widget3:
+  title: "For current students"
+  url: '/resources/'
+  image: "images/widgets/join.jpg"
+  text: 'Do you feel stuck with your administration or formalities? Need information, or help with the curriculum?'
 #
 # Use the call for action to show a button on the frontpage
 #

@@ -166,3 +166,176 @@ Erlangen is very well connected to the rest of Germany and beyond. Nuremberg <a 
 {% comment %}
 <p><a class="button tiny radius" href="{{site.baseurl}}/about/our_science/">Our Science ›</a></p>
 {% endcomment %}
+
+
+{%comment %}
+
+## Erlangen / Nuremberg / Fürth
+
+[Erlangen](https://erlangen.de/) is situated in the center of beautiful
+[Franconia](http://www.mygermancity.com/franconia), a region occupying
+the northern part of the state of [Bavaria](http://www.bayern.de/). It
+is an prosperous small town with approximately 100,000 residents and is
+just a short journey by road or rail from the much larger city of
+Nuremberg.The center of Erlangen is dominated by a large square and a
+baroque palace (today the home of the university administration). The
+idyll of the adjacent palace gardens attracts many students and
+visitors, especially during the warm summer months. Shopping is not only
+possible on the main street that runs through the city from Rathausplatz
+to the Burgberg, but also in the modern Arcaden, a large shopping mall.
+Erlangen's major employers are the university with its approx. 40,000
+students and 13,000 employees and Siemens which has a large presence in
+and around Erlangen.\
+The best ways to get around in Erlangen are by foot or -- even more
+popular -- by bike. Erlangen has, as a known eco-town, a well developed
+bike track network.\
+You can optionally use public transportation that brings you quickly to
+all destinations in the greater metropolitan area of Erlangen, Fürth and
+Nuremberg. The airport at Nuremberg is close to Erlangen city limits and
+provides a link to German hub airports and other European destinations.
+Erlangen is located in the middle of a culturally and geographically
+highly appealing and diversified region. FAU students give [further
+hints and tips about
+Erlangen](https://www.fau.eu/2021/08/17/frisch/erlangen-a-small-city-with-a-lot-to-offer/)
+On youtube, [short videos about
+Erlangen](https://www.youtube.com/channel/UCOMt00sy3pDkm4ibERV2i9g) are
+available in a few different languages, [youtube MeinErlangen
+channel](https://www.youtube.com/user/MeinErlangen) provides many
+interesting curiosities and facts about Erlangen.
+[Nuremberg](https://www.nuernberg.de/internet/stadtportal/), which is
+located 20 kilometers south of Erlangen, does not only have a very
+charming medieval center in which one can combine sightseeing and
+shopping but it is a stronghold especially for historically interested
+people. The medieval heritage of Nuremberg has been preserved in large
+parts in the old town and becomes particularly manifest in the fortress
+and the city wall. Visitors who would like to get informed about the
+more recent and darker past of Nuremberg can do so in the
+[Dokumentationszentrum](https://museums.nuernberg.de/documentation-center/)
+(Documentation Center) east of the city center.Not far from the
+Documentation Center is Nuremberg's [Zoological
+Garden](https://tiergarten.nuernberg.de/en/home) which is always a
+popular destination. The city of Nuremberg also provides [short
+introduction videos](https://www.youtube.com/user/CtzNuernberg) of this
+colorful city. Barely younger than its neighbor town is
+[Fürth](https://www.fuerth.de/). The town achieved historical fame as
+destination of Germany's first railway track (Nuremberg to Fürth) as
+well as being the birthplace of former US foreign minister and Nobel
+Peace Prize laureate Henry Kissinger. FAU students give [further hints
+and tips about
+Nuremberg](https://www.fau.eu/2021/08/17/frisch/nuremberg-a-vibrant-metropolis/).
+
+
+Please find [more information on the metropolitan area of Erlangen /
+Nuremberg / Fürth on the
+FAU-website](https://www.fau.eu/education/student-life/erlangen-nuremberg-region/).
+
+## Bavaria / Germany
+
+Erlangen belongs with altogether 23 administrative districts and eleven
+self-administrating towns to the Nuremberg Metropolitan Region. In its
+diversity, it is a unique and strong region in different fields as
+["Platz für Meister in der Metropolregion Nürnberg"
+](https://www.youtube.com/watch?v=V57dQxrOrJ4)on youtube gives insights
+into the world of sports, of basketball. More information on the
+[Nuremberg Metropolitan
+Region](https://www.metropolregionnuernberg.de/en). Further videos
+about [*Bavaria/Germany*](https://www.youtube.com/channel/UCBug0o1Os6yAu6Qt67QD6Xw)
+are provided on youtube, [Bamberg](http://www.stadt.bamberg.de/), the
+"Franconian Rome", is located 40 kilometers north of Erlangen. A visit
+to this university town which has been awarded the title World Heritage
+Site by UNESCO is always worthwhile to see its beautiful architectural
+monuments.
+
+## Culture
+
+**The Cultural Year**
+
+
+Being a university town Erlangen offers a variety of possibilities for
+cultural and social recreation. In addition to cinemas, theatres, the
+town hall and the culture center "[E-Werk](http://www.e-werk.de/)",
+there is a huge number of pubs, restaurants, and dance clubs.\
+There is, of course, also a big offering of varying events all through
+the year. The cultural year starts with the traditional [university
+ball](https://www.fau.eu/university/about-fau/events/university-ball/)
+of FAU Erlangen and the Nuremberg academies in January. Dance, musical
+performances, and a tombola are integral part of this festive event.\
+Most of the yearly events take place during the summer months.
+
+Art lovers can enjoy themselves during the "[Blue
+Night](http://www.blauenacht.nuernberg.de/)" in Nuremberg in the end of
+May. Performances of musicians, artists and actors take place in the
+streets and the museums of the blue illuminated town all through the
+night. The participating museums can be visited free of charge during
+this night.\
+One highlight takes place yearly at Whitsun, the Erlangen
+"[Bergkirchweih](http://www.der-berg-ruft.de/)", a kind of fair lasting
+ten days, during which visitors celebrate with music, rides, and, of
+course, with beer from the traditional mountain beer cellars. Only one
+week later the huge three day music festival "[Rock im
+Park](https://www.rock-im-park.com/)" takes place in Nuremberg, that
+comes up with a musical armada of international artists anew every year.
+
+Likewise in June comic lovers get their money's worth at the biennal
+"[International Comic Salon](http://www.comic-salon.de/)" in Erlangen.
+Due to the changing thematic focuses and the gigantic variety of
+exhibitors and vendors it is an event that one should definitely see at
+least once.\
+Cultural highlight of the academic year is the
+"[Schlossgartenfest](http://www.uni-erlangen.de/infocenter/veranstaltungen/schlossgartenfest/)",
+an open-air ball that always draws many visitors in July. In August you
+can enjoy even more music: The [Bardentreffen
+](https://bardentreffen.nuernberg.de/)is a gathering of musicians who
+play their various music all over the historical district of Nürnberg,
+and it's free of charge. Those who are more interested in the fine arts
+should not miss the [Erlanger
+Poetenfest](http://www.poetenfest-erlangen.de/).\
+Only every second year (alternating with the "Comic Salon") the "[Lange
+Nacht der Wissenschaften](http://www.nacht-der-wissenschaften.de/)"
+takes place in Erlangen, Fürth and Nuremberg in October. Almost every
+institute of the university as well as a variety of industrial
+institutions participate as exhibitors. Visitors are allowed interesting
+insights into the scientific areas which they otherwise know only
+partially or not at all. The cultural years ends with traditional
+Christmas markets, first and foremost, of course, the world famous
+"[Christkindlesmarkt](http://www.christkindlesmarkt.de/en/)". However,
+the different Christmas markets in Erlangen are also worth a visit
+during Advent season, especially the medieval one on the Neustädter
+Kirchplatz allures with its appealing ambience.
+
+## Nature and outdoor activities
+
+60 kilometers south of Erlangen the [Franconian Lake
+District](http://www.fraenkischeseen.de/portal/index.php) attracts many
+visitors especially during the summer months. Many different water sport
+activities are possible on the five big lakes, amongst them sailing,
+surfing, diving, and, of course, swimming. In addition there is a huge
+variety of possible recreational activities for "landlubbers" such as
+hiking, climbing, golf, horseback riding and many more. Northeast of
+Erlangen is the natural park landscape of "[Franconian
+Switzerland](http://www.fraenkische-schweiz.com/bilderbogen/en.html)",
+that offers a wide range of sights and activities. The Wiesent river,
+for example, the "Franconian Whitewater", is especially popular for
+canoeing in the summer. Those, for whom cycling and hiking through the
+beautiful landscape is not sufficient, can, for example, marvel at
+impressive rock formations and fossile remnants of cave bears in
+Germany's longest cave, the Devil's Cave Pottenstein. Skiing and
+sledging are possible activities in winter. The region is also renowned
+for its traditional food and drink and the [village of
+Aufsess](https://www.aufsess.de/) holds the world record for the highest
+ratio of breweries to residents.
+
+## Sports and student activities
+
+Those who are always mentally active need physical compensation.
+Students of FAU Erlangen-Nuremberg can use the low-cost offerings of the
+[University sports program](https://www.hochschulsport.fau.de/). The
+huge variety of sports range from martial arts to classic team sports
+like basketball or soccer to trend sports like Parkour and extraordinary
+activities such as gliding.
+
+![](https://www.map.study.fau.eu/files/2019/08/2019-06-Advanced-Materials-and-Processes-ENB-Elite-Cup-News-1024x768.jpg){width="0.7874in"
+height="0.3937in"}
+
+
+{% endcomment %}
