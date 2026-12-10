@@ -118,7 +118,7 @@ A beautiful result of Earth system interactions: the Great Barrier Reef in Austr
 {%endcomment%}
 
 <p>
-For further inquiries, contact: <i><span style="color:#0c778d">es-master@fau.de</span> Alternatively, you can give us a call at <span style="color:#0c778d">+49 (0)9131 8589725.</span></i> 
+For further inquiries, contact: <i><span style="color:#0c778d">es-master@fau.de</span> Alternatively, you can give us a call at <span style="color:#0c778d">004991318589725</span>.</i>
 </p>
 </div>
 

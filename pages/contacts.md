@@ -19,7 +19,7 @@ If you have any questions about the program or the application, please contact o
 Email: <a href="mailto:es-master@fau.de">es-master@fau.de</a>
 ' %}
 
-Alternatively, you can give us a call at <span style="color:#0c778d">+49 (0)9131 8589725.</span>
+Alternatively, you can give us a call at <span style="color:#0c778d">004991318589725</span>.
 
 ### Central Admission office
 
